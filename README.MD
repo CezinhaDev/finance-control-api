@@ -1,99 +1,98 @@
-📊 Finance Control API
+# 📊 Finance Control API
 
-API REST desenvolvida com Java e Spring Boot para controle de gastos pessoais, permitindo o gerenciamento de categorias e despesas de forma simples e organizada.
+API REST desenvolvida com **Java e Spring Boot** para controle de gastos pessoais, permitindo o gerenciamento de categorias e despesas de forma simples e organizada.
 
-Este projeto foi desenvolvido com foco em boas práticas, arquitetura em camadas e uso de padrões comuns no mercado.
+Este projeto foi desenvolvido com foco em boas práticas, arquitetura em camadas e padrões amplamente utilizados no mercado.
 
-🚀 Tecnologias Utilizadas
+---
 
-Java 21
+## 🚀 Tecnologias Utilizadas
 
-Spring Boot 3
+- Java 21  
+- Spring Boot 3  
+- Spring Web  
+- Spring Data JPA  
+- Bean Validation  
+- PostgreSQL  
+- Lombok  
+- Swagger / OpenAPI (Springdoc)  
 
-Spring Web
+---
 
-Spring Data JPA
+## 📌 Funcionalidades
 
-Bean Validation
+### 🔹 Categorias
 
-PostgreSQL
+- Criar categoria  
+- Listar todas as categorias  
+- Buscar categoria por ID  
+- Atualizar categoria  
+- Deletar categoria  
 
-Lombok
+### 🔹 Despesas
 
-Swagger / OpenAPI (Springdoc)
+- Criar despesas  
+- Listar todas as despesas  
+- Buscar despesas por ID  
+- Atualizar despesas  
+- Deletar despesas  
 
-📌 Funcionalidades
-✅ Categorias
+---
 
-Criar categoria
+## 🧱 Arquitetura do Projeto
 
-Listar todas as categorias
+O projeto segue a arquitetura em camadas:
 
-Buscar categoria por ID
+controllers → Entrada da aplicação (REST)
+services → Regras de negócio
+repositories → Acesso ao banco
+dtos → Transferência de dados
+mappers → Conversão entre Entity e DTO
+exceptions → Tratamento de erros
+config → Configurações gerais
 
-Atualizar categoria
+yaml
+Copiar código
 
-Deletar categoria
+---
 
-✅ Despesas
+## 🔗 Documentação da API (Swagger)
 
-Criar despesas
-
-Listar todas as despesas
-
-Buscar despesas por ID
-
-Atualizar despesas
-
-Deletar despesas
-
-🧱 Arquitetura do Projeto
-
-O projeto segue uma arquitetura em camadas:
-
-controllers   → Camada de entrada (REST)
-services      → Regras de negócio
-repositories  → Acesso ao banco de dados
-dtos          → Objetos de transferência de dados
-mappers       → Conversão entre Entity e DTO
-exceptions    → Tratamento de erros personalizados
-config        → Configurações do projeto
-
-🔗 Documentação da API (Swagger)
-
-A API está documentada com Swagger.
-
-Após rodar o projeto, acesse:
+Após iniciar a aplicação, acesse:
 
 http://localhost:8080/swagger-ui/index.html
 
-⚙️ Como Executar o Projeto
-Pré-requisitos
+yaml
+Copiar código
 
-Java 21 instalado
+---
 
-Maven instalado
+## ⚙️ Como Executar o Projeto
 
-PostgreSQL rodando
+### ✅ Pré-requisitos
 
-Configuração do banco
+- Java 21  
+- Maven  
+- PostgreSQL  
 
-No arquivo application.properties (ou application.yml):
+---
 
+### ✅ Configurar o banco
+
+No arquivo `application.properties`:
+
+```properties
 spring.datasource.url=jdbc:postgresql://localhost:5432/finance_db
 spring.datasource.username=seu_usuario
 spring.datasource.password=sua_senha
 
 spring.jpa.hibernate.ddl-auto=update
 spring.jpa.show-sql=true
+✅ Rodar o projeto
 
-Subir o projeto
-mvn clean
 mvn spring-boot:run
-
-🧪 Testar a API
-
-Você pode testar usando:
+🧪 Testes
+Você pode testar a API com:
 
 Swagger
 
@@ -101,12 +100,14 @@ Postman
 
 Insomnia
 
-Exemplo de JSON para criar categoria:
+Exemplo de JSON para criar categoria
+json
+Copiar código
 {
   "name": "Alimentação"
 }
-
 📂 Estrutura de Pastas
+
 src/main/java/com/gastos/simples/finance_control_api
 ├── controllers
 ├── dtos
@@ -116,21 +117,16 @@ src/main/java/com/gastos/simples/finance_control_api
 ├── services
 ├── exceptions
 └── config
+🎯 Objetivo do Projeto
+Projeto desenvolvido para fins de estudo e portfólio, aplicando conceitos como:
 
-📌 Objetivo do Projeto
+Arquitetura em camadas
 
-Este projeto foi desenvolvido com foco em:
+DTOs e Mappers
 
-Praticar desenvolvimento com Spring Boot
+Boas práticas com Spring Boot
 
-Treinar arquitetura REST
-
-Aplicar DTOs e Mappers
-
-Utilizar boas práticas de código
-
-Criar um projeto para portfólio
+Documentação com Swagger
 
 👨‍💻 Autor
-
 César Henrique
